@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Chordify Paywall Blocker",
+  "version": "1.0",
+  "description": "Blocks the paywall on Chordify.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chordify.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://chordify.net/*"],
+      "js": ["background.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
